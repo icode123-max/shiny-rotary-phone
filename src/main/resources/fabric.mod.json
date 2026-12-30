@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "kaliclient",
+  "version": "${version}",
+  "name": "KaliClient",
+  "description": "Singleplayer NPC-hunting toolkit",
+  "authors": [
+    "KALI"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/kaliclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.kaliclient.KaliClient"
+    ]
+  },
+  "mixins": [
+    "kaliclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

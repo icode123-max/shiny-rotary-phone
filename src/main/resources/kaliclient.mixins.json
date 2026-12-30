@@ -1,0 +1,2 @@
+{ "required": true, "package": "com.kaliclient.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["OutlineMixin", "CameraMixin", "LookMixin", "XrayMixin"], "injectors": { "defaultRequire": 1 } }
